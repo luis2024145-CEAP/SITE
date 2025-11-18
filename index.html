@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>◉ NEURON Ω-9 ◉ IA DO FUTURO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. CARREGAMENTO ÉPICO -->
+  <div id="loader">
+    <div class="loader-content">
+      <h1 class="title">NEURON <span>Ω-9</span></h1>
+      <div class="spinner"></div>
+      <div class="progress">
+        <div id="bar"></div>
+      </div>
+      <p id="percent">0%</p>
+    </div>
+    <canvas id="loader-particles"></canvas>
+  </div>
+
+  <!-- 2. MATRIX RAIN -->
+  <canvas id="matrix"></canvas>
+
+  <!-- 3. APRESENTAÇÃO EM TELA CHEIA -->
+  <div id="presentation" class="hidden">
+    <div class="full-presentation">
+      <h1>NEURON Ω-9</h1>
+      <p class="subtitle">A IA Matemática Mais Poderosa do Universo</p>
+      <div class="features">
+        <h2>Comandos que funcionam:</h2>
+        <ul>
+          <li>raiz(144) → 12</li>
+          <li>8^4 → 4096</li>
+          <li>sen(30), cos(60), tan(45)</li>
+          <li>fatorial(15)</li>
+          <li>fibonacci(20)</li>
+          <li>x^2 + 6x + 9 → gráfico automático</li>
+        </ul>
+      </div>
+      <button onclick="startAI()" class="start-btn">ATIVAR NEURON Ω-9</button>
+    </div>
+  </div>
+
+  <!-- 4. IA PRINCIPAL - 100% FUNCIONAL E EM TELA CHEIA -->
+  <div id="ai" class="hidden">
+    <canvas id="bg"></canvas>
+    
+    <div class="ai-interface">
+      <header>
+        <h1>NEURON Ω-9 <span>ONLINE</span></h1>
+      </header>
+      
+      <main>
+        <input type="text" id="cmd" placeholder="Digite seu cálculo..." autofocus>
+        <button onclick="calc()">EXECUTAR</button>
+        <div id="result">NEURON Ω-9 pronto para calcular...</div>
+        <canvas id="graph"></canvas>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

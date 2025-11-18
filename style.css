@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Share+Tech+Mono&display=swap');
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { height:100vh; width:100vw; overflow:hidden; background:#000; color:#0ff; font-family:'Share Tech Mono', monospace; }
+
+/* LOADER */
+#loader {
+  position:fixed; inset:0; background:#000; z-index:9999;
+  display:flex; align-items:center; justify-content:center;
+}
+.loader-content {
+  text-align:center; z-index:10;
+}
+.title {
+  font-family:'Orbitron'; font-size:140px; text-shadow:0 0 100px #0ff;
+}
+.title span { color:#0f9; }
+.spinner {
+  width:300px; height:300px; border:20px solid #111;
+  border-top:20px solid #0ff; border-radius:50%;
+  margin:60px auto; animation:spin 2s linear infinite;
+}
+.progress {
+  width:800px; height:40px; background:#111; border:6px solid #0ff;
+  border-radius:30px; margin:50px auto; overflow:hidden;
+}
+#bar { width:0%; height:100%; background:linear-gradient(90deg,#0ff,#0f9); transition:width 0.5s; }
+#percent { font-size:80px; color:#0f9; }
+#loader-particles { position:absolute; inset:0; }
+
+/* MATRIX */
+#matrix { position:fixed; inset:0; z-index:1; }
+
+/* APRESENTAÇÃO TELA CHEIA */
+#presentation {
+  position:fixed; inset:0; z-index:999; background:#000;
+  display:flex; align-items:center; justify-content:center; text-align:center;
+}
+.full-presentation {
+  width:100%; height:100%; display:flex; flex-direction:column;
+  align-items:center; justify-content:center; padding:50px;
+}
+.full-presentation h1 {
+  font-family:'Orbitron'; font-size:160px; text-shadow:0 0 120px #0ff;
+}
+.subtitle { font-size:70px; color:#0f9; margin:40px 0; }
+.features h2 { font-size:80px; margin:60px 0; }
+.features ul { font-size:60px; line-height:2; }
+.start-btn {
+  margin-top:100px; padding:50px 200px; font-size:90px;
+  background:transparent; border:12px solid #0ff; color:#0ff;
+  border-radius:100px; cursor:pointer; box-shadow:0 0 300px #0ff;
+}
+.start-btn:hover { background:#0ff; color:#000; transform:scale(1.1); }
+
+/* IA PRINCIPAL - TUDO VISÍVEL */
+.hidden { display:none; }
+#ai { position:fixed; inset:0; z-index:10; }
+#bg { position:fixed; inset:0; z-index:1; opacity:0.6; } /* fundo não cobre nada */
+
+.ai-interface {
+  position:relative; z-index:20; width:100%; height:100%;
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+}
+header h1 {
+  font-family:'Orbitron'; font-size:120px; text-shadow:0 0 100px #0ff; margin:40px;
+}
+#cmd {
+  width:90%; max-width:1400px; padding:60px; font-size:80px;
+  background:#000; border:12px solid #0ff; color:#0ff;
+  text-align:center; border-radius:50px; box-shadow:0 0 200px #0ff;
+}
+#cmd:focus { outline:none; box-shadow:0 0 400px #0ff; }
+button {
+  margin:50px; padding:50px 150px; font-size:80px;
+  background:#0ff; color:#000; border:none; border-radius:50px;
+  cursor:pointer; box-shadow:0 0 200px #0ff;
+}
+button:hover { background:#0f9; }
+#result {
+  margin:60px; padding:80px; background:rgba(0,255,255,0.15);
+  border:12px solid #0ff; border-radius:50px; font-size:100px;
+  min-height:200px; width:90%; max-width:1600px; text-align:center;
+}
+#graph {
+  margin:60px; width:90%; max-width:1600px; height:600px;
+  background:#000; border:12px solid #0ff; border-radius:50px;
+  box-shadow:0 0 300px #0ff;
+}
+
+@keyframes spin { from{transform:rotate(0deg)} to{transform:rotate(360deg)} }
